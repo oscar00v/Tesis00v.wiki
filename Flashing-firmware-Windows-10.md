@@ -9,3 +9,5 @@
 4)Seleccionar Develop mode en despued de selecionar el chip a utilizar Esp32
 
 ![flash_mode](https://user-images.githubusercontent.com/81721335/197898234-da32c48c-092c-444d-93a2-cbec3ecd27ee.png)
+
+5) 
