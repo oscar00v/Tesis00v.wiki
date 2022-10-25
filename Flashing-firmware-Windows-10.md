@@ -1,0 +1,1 @@
+1) Descargar el firmware del esp32 [Flash Download Tools](https://www.espressif.com/en/support/download/other-tools)
