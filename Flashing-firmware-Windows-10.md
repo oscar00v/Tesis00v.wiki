@@ -14,6 +14,6 @@
 
 * 0x1000 bootloader.bin
 * 0x8000 partition-table.bin
-* 0x10000 Prefered Consol .bin
+* 0x10000 (Prefered Consol).bin
 
 ![campos frimware](https://user-images.githubusercontent.com/81721335/197903184-f972491f-6081-44f7-8d32-afe64feee6f1.jpg)
