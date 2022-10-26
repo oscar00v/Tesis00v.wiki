@@ -16,4 +16,14 @@
 * 0x8000 partition-table.bin
 * 0x10000 (Prefered Consol).bin
 
+Los archivos los puedes encontrar en esta liga: 
+
 ![campos frimware](https://user-images.githubusercontent.com/81721335/197903184-f972491f-6081-44f7-8d32-afe64feee6f1.jpg)
+
+6) Seleccionar el COM adecuado 
+
+7) Precionar Start
+
+8)En algunos esp32 se nesecita presionar el boton de boot (Eneable) fisico encontrado en la tarjeta PCB
+
+9) Esperar a que termine 
