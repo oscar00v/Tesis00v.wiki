@@ -24,6 +24,6 @@ Los archivos los puedes encontrar en esta liga:
 
 7) Precionar Start
 
-8) En algunos esp32 se nesecita presionar el boton de boot (Eneable) fisico encontrado en la tarjeta PCB
+8) En algunos ESP32 se nesecita presionar el boton de boot (Eneable) fisico encontrado en la tarjeta PCB
 
 9) Esperar a que termine 
