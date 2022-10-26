@@ -16,7 +16,7 @@
 * 0x8000 partition-table.bin
 * 0x10000 (Prefered Consol).bin
 
-Los archivos los puedes encontrar en esta liga: 
+Los archivos los puedes encontrar en esta liga: https://drive.google.com/file/d/1396vT5BOdnFY7QuMxmFZ91IA8xeiRvLQ/view?usp=sharing
 
 ![campos frimware](https://user-images.githubusercontent.com/81721335/197903184-f972491f-6081-44f7-8d32-afe64feee6f1.jpg)
 
