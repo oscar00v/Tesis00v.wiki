@@ -76,7 +76,7 @@ VIN | SNES p1 | 1 | 5v | Power
 GPIO 5 | SNES p1 | 2 | P1_CLK | Player1 Clock
 GPIO 32 | SNES p1 | 3 | Latch | Latch
 GPIO 19 | SNES p1 | 4 | Pi_D0 | Data 1
-GPIO 21 | Snes p1 | 5 | P1_D1 | Data 2
+GPIO 21 | SNES p1 | 5 | P1_D1 | Data 2
 GPIO 23 | SNES p1 | 6 | P1_Sel | Control Select
 GND | SNES p1 | 7 | Gnd | Power
 
