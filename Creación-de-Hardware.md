@@ -8,3 +8,82 @@
 Pinout
 
 ![SNES pin out](https://user-images.githubusercontent.com/81721335/199123764-0bb2522d-9654-4143-81d3-2cebac910458.png)
+
+
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/Oscar/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/Oscar/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{font-weight:700;
+	border:.5pt solid windowtext;}
+.xl66
+	{border:.5pt solid windowtext;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+
+GPIO | Cord | Pin | Name | USE
+-- | -- | -- | -- | --
+VIN | SNES p1 | 1 | 5v | Power
+GPIO 5 | SNES p1 | 2 | P1_CLK | Player1 Clock
+GPIO 32 | SNES p1 | 3 | Latch | Latch
+GPIO 19 | SNES p1 | 4 | Pi_D0 | Data 1
+GPIO 21 | Snes p1 | 5 | P1_D1 | Data 2
+GPIO 23 | SNES p1 | 6 | P1_Sel | Control Select
+GND | SNES p1 | 7 | Gnd | Power
+
+
+
+</body>
+
+</html>
+
+***
