@@ -68,7 +68,7 @@ td
 
 <body link="#0563C1" vlink="#954F72">
 
-Conexiones acorde a la tabla segun los Pines:
+* Conexiones acorde a la tabla segun los Pines:
 
 GPIO | Cord | Pin | Name | USE
 -- | -- | -- | -- | --
