@@ -68,7 +68,7 @@ td
 
 <body link="#0563C1" vlink="#954F72">
 
-
+Conexiones acorde a la tabla segun los Pines:
 
 GPIO | Cord | Pin | Name | USE
 -- | -- | -- | -- | --
@@ -89,4 +89,9 @@ GND | SNES p1 | 7 | Gnd | Power
 ![diagrama fisico esp32](https://user-images.githubusercontent.com/81721335/199125405-5d61d835-9b8e-40d0-8aaa-46f22acbc87d.jpg)
 
 ***
+
 ## Nintendo 64
+Pinout
+
+![n64 diagrama pin](https://user-images.githubusercontent.com/81721335/199129130-0f54be29-ed9c-4abb-842e-ab6e4ae7998e.png)
+
