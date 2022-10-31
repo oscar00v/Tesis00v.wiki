@@ -3,3 +3,4 @@ Welcome to the Tesis00v wiki!
 Manual de usuario
 
 1)[Flashing en Windows ](https://github.com/oscar00v/Tesis00v/wiki/Flashing-firmware-Windows-10)
+2)[Creacion hardware](https://github.com/oscar00v/Tesis00v/wiki/Creacion-de-Hardware)
