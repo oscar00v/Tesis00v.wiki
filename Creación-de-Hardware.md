@@ -89,3 +89,4 @@ GND | SNES p1 | 7 | Gnd | Power
 ![diagrama fisico esp32](https://user-images.githubusercontent.com/81721335/199125405-5d61d835-9b8e-40d0-8aaa-46f22acbc87d.jpg)
 
 ***
+## Nintendo 64
