@@ -1,5 +1,5 @@
 # Tabla de contenido
-* SNES
+* [SNES](https://github.com/oscar00v/Tesis00v/wiki/Creaci%C3%B3n-de-Hardware#adaptacion-snes)
 * N64
 * GameCube
 
