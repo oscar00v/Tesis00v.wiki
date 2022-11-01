@@ -173,3 +173,6 @@ GND | N64 P1 | 3 | GND | Power
 
 ![Conexion N64(1)](https://user-images.githubusercontent.com/81721335/199129571-2307dbea-0937-4a20-8de9-48415991b5d2.jpg)
 
+
+***
+## GameCube
