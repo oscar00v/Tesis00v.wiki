@@ -261,3 +261,8 @@ GND | GC P1 | Shild | GND | Power
 
 </html>
 
+![gamecube y esp](https://user-images.githubusercontent.com/81721335/199138276-48db3ca2-6078-445f-815f-a29e20ca8385.jpg)
+
+***
+
+
