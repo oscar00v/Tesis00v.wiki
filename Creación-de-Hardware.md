@@ -1,7 +1,7 @@
 # Tabla de contenido
 * [SNES](https://github.com/oscar00v/Tesis00v/wiki/Creaci%C3%B3n-de-Hardware#adaptacion-snes)
 * [N64](https://github.com/oscar00v/Tesis00v/wiki/Creaci%C3%B3n-de-Hardware#nintendo-64)
-* GameCube
+* [GameCube](https://github.com/oscar00v/Tesis00v/wiki/Creaci%C3%B3n-de-Hardware#gamecube)
 
 ***
 ## Adaptacion Snes
