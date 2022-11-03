@@ -68,7 +68,7 @@ td
 
 <body link="#0563C1" vlink="#954F72">
 
-* Conexiones acorde a la tabla segun los Pines:
+* Conexiones acorde a la tabla según los Pines:
 
 GPIO | Cord | Pin | Name | USE
 -- | -- | -- | -- | --
@@ -95,7 +95,7 @@ Pinout
 
 ![n64 diagrama pin](https://user-images.githubusercontent.com/81721335/199129130-0f54be29-ed9c-4abb-842e-ab6e4ae7998e.png)
 
-* Conexiones acorde a la tabla segun los Pines:
+* Conexiones acorde a la tabla según los Pines:
 
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
@@ -180,7 +180,7 @@ Pinout
 
 ![gamecube_pinout](https://user-images.githubusercontent.com/81721335/199132855-2b81462f-2417-406f-8391-66cdb6987594.png)
 
-* Conexiones acorde a la tabla segun los Pines:
+* Conexiones acorde a la tabla según los Pines:
 
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
