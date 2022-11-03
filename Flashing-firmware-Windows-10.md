@@ -10,7 +10,7 @@
 
 ![flash_mode](https://user-images.githubusercontent.com/81721335/197898234-da32c48c-092c-444d-93a2-cbec3ecd27ee.png)
 
-5) Seleccionar los siguentes campos para botear el Esp32 (estableser estos parametros en el espacio de memoria)
+5) Seleccionar los siguentes campos para botear el Esp32 (establecer estos parametros en el espacio de memoria)
 
 * 0x1000 bootloader.bin
 * 0x8000 partition-table.bin
