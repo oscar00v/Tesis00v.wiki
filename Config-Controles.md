@@ -19,3 +19,5 @@ Terminal SetUP:
 
 Buscar la MAC address: 
 ![Screenshot 2022-11-10 174651](https://user-images.githubusercontent.com/81721335/201229551-6d258d03-ce35-4ef1-a314-a9b7e3114cd0.jpg)
+
+Actualizar la MAC address del control con el programa de Sixaxis pair Tool, con esto el controlo y el Esp ya deberian de aparearse sin problemas
