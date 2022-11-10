@@ -8,4 +8,6 @@ Manual de usuario:
 
 3)[Donde conseguir los adaptadores](https://github.com/oscar00v/Tesis00v/wiki/Donde-conseguir-los-adaptadores%3F)
 
-4)[Configuracion del control ](https://github.com/oscar00v/Tesis00v/wiki/Configuracion-del-control)
+4)
+
+5)[Configuracion del control usando URLB](https://github.com/oscar00v/Tesis00v/wiki/Configuracion-del-control)
