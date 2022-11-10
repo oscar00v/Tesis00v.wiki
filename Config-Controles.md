@@ -8,5 +8,12 @@ Se nesecita encontrar la MAC address del dispositivo a apariar
 
 Para encontrar la MAC address del Esp32 se puede hacer uso de cualquier terminal serial como : [TeraTerm](https://ttssh2.osdn.jp/index.html.en)
  o [Putty](https://www.putty.org/)
+
 Escoger el puerto el cual se establece la comunicacio del Esp32
 ![teraterm](https://user-images.githubusercontent.com/81721335/201227111-7333b415-2149-4b4f-9af5-5ae5914e0b94.jpg)
+
+Terminal SetUP:
+![Screenshot 2022-11-10 172859](https://user-images.githubusercontent.com/81721335/201227401-4583d883-746c-47ef-88e9-0bf531058c7e.jpg)
+
+Buscar la MAC address: 
+![Screenshot 2022-11-10 174651](https://user-images.githubusercontent.com/81721335/201229551-6d258d03-ce35-4ef1-a314-a9b7e3114cd0.jpg)
