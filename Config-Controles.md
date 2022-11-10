@@ -3,7 +3,10 @@
 Para esta version se nesecita utliziar el software: [Sixaxis pair tool](https://sixaxispairtool.en.lo4d.com/windows#:~:text=The%20Sixaxis%20Pair%20Tool%20is,games%20with%20your%20PS3%20controller.)
 
 Se nesecita encontrar la MAC address del dispositivo a apariar
+
 ![Screenshot 2022-11-10 172239](https://user-images.githubusercontent.com/81721335/201226675-e0145abe-cef5-4fe9-9fd5-450fe45ea0aa.jpg)
 
 Para encontrar la MAC address del Esp32 se puede hacer uso de cualquier terminal serial como : [TeraTerm](https://ttssh2.osdn.jp/index.html.en)
  o [Putty](https://www.putty.org/)
+Escoger el puerto el cual se establece la comunicacio del Esp32
+![teraterm](https://user-images.githubusercontent.com/81721335/201227111-7333b415-2149-4b4f-9af5-5ae5914e0b94.jpg)
