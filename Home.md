@@ -7,3 +7,5 @@ Manual de usuario:
 2)[Creación hardware](https://github.com/oscar00v/Tesis00v/wiki/Creaci%C3%B3n-de-Hardware)
 
 3)[Donde conseguir los adaptadores](https://github.com/oscar00v/Tesis00v/wiki/Donde-conseguir-los-adaptadores%3F)
+
+4)[Configuracion del control ](https://github.com/oscar00v/Tesis00v/wiki/Configuracion-del-control)
