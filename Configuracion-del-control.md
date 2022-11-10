@@ -19,8 +19,8 @@ Se puede cambiar la configuracion de los siguentes parametros:
 
 **Modo**: GamePad (Para configurar un control) "Se selecciona este para poder aparear un control inalambrico, tambien se puede poner un teclado, mouse o alguna otra alternativa".
 
-**Src lable**: XBOX ONE S / X|S (Se selecciona la familia del control que se va a utilizar) "Se puede seleccionar cualquier otra familia"
+**Src lable**: XBOX ONE S / X|S (Se selecciona la familia del control que se va a utilizar) "Se puede seleccionar cualquier otra familia".
 
-**Dst Lable**: GameCube (Se puede dejar como Default)  "Por la configuracion en la que se encuentra ya esta configurado esta opcion segun la consola la cual se cargo el Esp32, se puede seleccionar la misma consola a utilizar para disminuir errores"
+**Dst Lable**: GameCube (Se puede dejar como Default)  "Por la configuracion en la que se encuentra ya esta configurado esta opcion segun la consola la cual se cargo el Esp32, se puede seleccionar la misma consola a utilizar para disminuir errores".
 
 ![Screenshot 2022-11-10 1641472](https://user-images.githubusercontent.com/81721335/201222793-9e524943-fec2-47ea-836f-91927012d329.jpg)
