@@ -21,3 +21,14 @@ Buscar la MAC address:
 ![Screenshot 2022-11-10 174651](https://user-images.githubusercontent.com/81721335/201229551-6d258d03-ce35-4ef1-a314-a9b7e3114cd0.jpg)
 
 Actualizar la MAC address del control con el programa de Sixaxis pair Tool, con esto el controlo y el Esp ya deberian de aparearse sin problemas
+
+***
+
+# Familia Xbox
+## Xbox One S/ X|S
+La configuracion para este es muy sencilla, una vez conectandolo o energizando el Esp32 se pone en modo apareamiento, el controla a su vez se nesecita poner en modo de apariamiento y esperar a que se comuniquen entre ambos, si no se comuinican se nesecitan apagar los 2 dispositivos y volver a vincularlos, se recomienda hacer uso de la configuracion en [Blue Retro Web Bluthood page](https://github.com/oscar00v/Tesis00v/wiki/Configuracion-del-control)
+
+***
+
+# Familia de Nintendo 
+Para estos controles la configuracion es la misma que la del Xbox, tambien se recomienda hacer uso de [Blue Retro Web Bluthood page](https://github.com/oscar00v/Tesis00v/wiki/Configuracion-del-control) en el caso de no poderse conectar como ultimo recurso
