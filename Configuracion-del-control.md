@@ -3,10 +3,10 @@ Libreria BluePad para la configuración de los controles y mapeo de sus botones,
 Se puede configurar el microcontrolador, después de cargar y hacer las particiones del Esp32 ([Paso 1](https://github.com/oscar00v/Tesis00v/wiki/Flashing-firmware-Windows-10)), se puedo conectar a una Web Bluethood:
 [Blue Retro Web Bluthood page](https://blueretro.io/blueretro.html)
 
-Sin tener conectado nigun dispositibo se puede abrir la pagina del Bluereto:
+Sin tener conectado ningun dispositivo se puede abrir la página del Bluereto:
 ![Screenshot 2022-11-10 162923](https://user-images.githubusercontent.com/81721335/201219671-7462c17b-df22-4032-bcd0-658437a77452.jpg)
 
-Conectar el microcontrolador con la pagina, se nesecita habilitar el Bluethood de la computadora para establecer la conexion
+Conectar el microcontrolador con la pagina. Se nesecita habilitar el Bluethood de la computadora para establecer la conexión
 ![BlueRetro Advance config - Google Chrome 11_10_2022 4_32_38 PM](https://user-images.githubusercontent.com/81721335/201220131-0511109d-65f7-4f91-8b09-631348e5dd7e.png)
 En ocacciones no se conecta correctamente, en este caso se recomiendo desconectar el Esp32 de la energia y volverlo a conectar.
 
