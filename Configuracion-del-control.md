@@ -8,9 +8,10 @@ Sin tener conectado ningun dispositivo se puede abrir la página del Bluereto:
 
 Conectar el microcontrolador con la pagina. Se nesecita habilitar el Bluethood de la computadora para establecer la conexión
 ![BlueRetro Advance config - Google Chrome 11_10_2022 4_32_38 PM](https://user-images.githubusercontent.com/81721335/201220131-0511109d-65f7-4f91-8b09-631348e5dd7e.png)
-En ocacciones no se conecta correctamente, en este caso se recomiendo desconectar el Esp32 de la energia y volverlo a conectar.
 
-Una vez conectado se vera la pagina de la siguiente manera:
+En ocasiones no se conecta correctamente, en este caso se recomienda desconectar el Esp32 de la energía y volverlo a conectar.
+
+Una vez conectado se verá la página de la siguiente manera:
 ![Screenshot 2022-11-10 164147](https://user-images.githubusercontent.com/81721335/201221367-a105004d-8f11-465f-aca3-2ec393b1524f.jpg)
 
 Se puede cambiar la configuración de los siguentes parametros:
