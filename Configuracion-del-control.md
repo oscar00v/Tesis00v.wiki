@@ -22,6 +22,6 @@ Se puede cambiar la configuración de los siguentes parámetros:
 
 **Src lable**: XBOX ONE S / X|S (Se selecciona la familia del control que se va a utilizar) "Se puede seleccionar cualquier otra familia".
 
-**Dst Lable**: GameCube (Se puede dejar como Default)  "Por la configuración en la que se encuentra ya esta configurado esta opción según la consola que se cargó se cargo el Esp32, se puede seleccionar la misma consola a utilizar para disminuir errores".
+**Dst Lable**: GameCube (Se puede dejar como Default)  "Por la configuración en la que se encuentra, ya está configurada esta opción según la consola que se cargó al Esp32. Se puede seleccionar la misma consola a utilizar para disminuir errores".
 
 ![Screenshot 2022-11-10 1641472](https://user-images.githubusercontent.com/81721335/201222793-9e524943-fec2-47ea-836f-91927012d329.jpg)
