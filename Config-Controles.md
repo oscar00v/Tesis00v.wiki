@@ -1,6 +1,6 @@
 # Familia PS
 ## Dualshock 3 & Dualshock 4
-Para esta version se necesita utliziar el software: [Sixaxis pair tool](https://sixaxispairtool.en.lo4d.com/windows#:~:text=The%20Sixaxis%20Pair%20Tool%20is,games%20with%20your%20PS3%20controller.)
+Para esta versión se necesita utlizar el software: [Sixaxis pair tool](https://sixaxispairtool.en.lo4d.com/windows#:~:text=The%20Sixaxis%20Pair%20Tool%20is,games%20with%20your%20PS3%20controller.)
 
 Se necesita encontrar la MAC address del dispositivo a apariar
 
