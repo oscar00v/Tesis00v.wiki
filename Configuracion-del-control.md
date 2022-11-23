@@ -6,7 +6,7 @@ Se puede configurar el microcontrolador, después de cargar y hacer las particio
 Sin tener conectado ningún dispositivo se puede abrir la página del BlueRetro:
 ![Screenshot 2022-11-10 162923](https://user-images.githubusercontent.com/81721335/201219671-7462c17b-df22-4032-bcd0-658437a77452.jpg)
 
-Conectar el microcontrolador con la pagina. Se nesecita habilitar el Bluethood de la computadora para establecer la conexión
+Conectar el microcontrolador con la pagina. Se nesecita habilitar el Bluetooth de la computadora para establecer la conexión
 ![BlueRetro Advance config - Google Chrome 11_10_2022 4_32_38 PM](https://user-images.githubusercontent.com/81721335/201220131-0511109d-65f7-4f91-8b09-631348e5dd7e.png)
 
 En ocasiones no se conecta correctamente, en este caso se recomienda desconectar el Esp32 de la energía y volverlo a conectar.
